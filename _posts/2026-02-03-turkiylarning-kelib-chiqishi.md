@@ -1,0 +1,20 @@
+---
+layout: post
+title: "Turkiylarning kelib chiqishi"
+---
+
+Tarixda o‘zbek atamasi temuriylarni Movarounnahrdan siqib chiqargan, to rus istilosiga qadar O‘rta Osiyoda hukmron davlatlarga asos solgan ko‘chmanchi qabilalar uyushmasiga nisbatan qo‘llangan. Inqilob davriga kelib O‘rta Osiyo elitasi mintaqaning butun o‘troq musulmon aholisi, uning tili va madaniyatini ta’riflashda “o‘zbek” atamasidan foydalana boshlagan. Jadidchilik esa O‘rta Osiyo turkiy xalqlarning beshigi bo‘lgani, mintaqadagi butun aholi turkiy ekani va mana shu milliy o‘zlikni qayta tiklashgina taraqqiyotga eltishi mumkinligi haqidagi iddaolarga asoslangan edi. Turkiylikka yuz berish boshqa ma’nolar qatori forsiy an’analarga qarshi isyon, o‘zlikni forsiylikdan tozalashning shakli ham edi. Ammo bu tushuncha aks ta’sirga ega bo‘ldi. Ba’zi rahnomalar Sovet Ittifoqi yordami bilan milliy o‘zligimiz bo‘lmish turkiylikni o‘zbek, qozoq, qirg‘iz, turkman deya aholi ongidan o‘chirib tashladilar. Mana endi turkiylik tarixi haqida so‘z yuritsak.
+
+Turklarning kelib chiqishi insoniyatning ikkinchi otasi — Nuh alayhissalomga borib taqaladi. U zot alayhissalomning Yofas (laqabi Abu Turk) ismli o‘g‘illaridan tarqalgan turkiylar uzoq yillar Nuh alayhissalomning e’tiqodida yashadilar. Undan so‘ng O‘g‘uzxon butga sig‘ingan otasi bilan kurashib, qavmini buzuq e’tiqoddan qaytardi. O‘zi 150 yil umr ko‘rdi. O‘g‘uzxonning payg‘ambar yoki avliyo ekanligi haqidagi qarashlar juda keng tarqalgan. Bu haqida keyinroq batafsil to‘xtalamiz.
+
+Mahmud Qoshg‘ariy o‘zining “Devoni lug‘otit turk” asarida: “Turk Nuh o‘g‘lining ismidir. Alloh tomonidan bu ism Nuhning o‘g‘li — Turkning avlodlariga berilgandir”, — deya yozib qoldirgan. “Turk” so‘zi “kuchli”, “baquvvat” ma’nolarini bildiradi. Xuddi shu so‘z mumtoz fors adabiyotida “go‘zal inson” ma’nosini ifodalaydi.
+
+Turklarning qipchoq va o‘g‘uz qabilalari tashqi ko‘rinish jihatidan rimliklarga, qirg‘iz qabilalari esa xitoyliklarga o‘xshaydi. O‘g‘uzlar esa ba’zi manbalarda turkmanlar deb ham ataladi. Turkman nomining paydo bo‘lishiga keladigan bo‘lsak, o‘g‘uzlar o‘z o‘lkalaridan Movarounnahr va Eronga kelib, yerli aholi bilan aralashib ketishadi. Iqlim, havo va suv ta’sirida yashash tarzi va odatlari jihatidan tojiklarga o‘xshab ketadilar. Ammo tashqi ko‘rinish jihatidan tojiklarga quyi­b qo‘ygandek o‘xshamaganlari uchun eroniylar ularni “turkmand”, “turkmonand” deb atay boshlaganlar.
+
+Turklarning ilk qo‘nim topgan yerlari, ya’ni ona vatanlari Baykal ko‘lining janubi-g‘arbiy qismiga to‘g‘ri keladi. Turkiy davlatchilik tarixining boshlang‘ich nuqtasi uyg‘ur turklarining vatani, ya’ni bugungi Xitoy istibdodi ostidagi Sharqiy Turkiston bo‘lib, u “Osiyoning qalbi” sifatida tarixga muhrlangan. Sharqiy Turkiston turkiylarning ona vatani, turkiy madaniyat va urf-odatning asosiy beshigidir.
+
+“Dada Qorqut hikoyalari”, “Qutadg‘u bilig”, “Devonu lug‘otit turk” kabi o‘z davrining shoh asarlari uning bag‘rida dunyoga kelgan.
+
+Haqli savol tug‘iladi: aslida Turkistonmi yoki O‘rta Osiyo? Bu ikkisi orasida qanday farq bor? Bugun ko‘plab davlatlarga uyushtirilayotgan fitna va tahdidlarga guvoh bo‘lmoqdamiz. Xuddi shu kabi Sovet Ittifoqi ham o‘lkamizga kirib kelgan onda xalqimizning bir millatga mansublik shu­urini yo‘q qilish va Turkistonni o‘z imperiyasining bir qismi qilmoq uchun “Turkiston” nomining qo‘llanishiga qarshi chiqadi. Natijada Turkiston atamasi 1925-yildan boshlab Sovet davlati hujjatlaridan olib tashlandi. Uning o‘rniga O‘rta Osiyo va Qozog‘iston nomi ilgari surildi. Shuningdek, g‘arblik tadqiqotchilar ham 1950-yildan hozirga qadar bizning zaminni Turkiston deb emas, balki sovetlar ta’sirida ommalashgan O‘rta Osiyo deb nomlamoqdan hech chekinmadilar. Bu orqali dunyo va Islom olamida Turkiston so‘zi, Turkiston davlati­ning unutilish g‘oyasiga sidqidildan bel bog‘lab xizmat qildilar.
+
+Tarix har doim ham bizga to‘g‘ri va haqqoniy tarzda yetib kelmasligi mumkin. Ammo undan to‘g‘ri xulosalar chiqara olsak, o‘zimizni va o‘lkamizni yot g‘oyaviy ta’sir va tahdidlardan himoya qilgan bo‘lamiz.
